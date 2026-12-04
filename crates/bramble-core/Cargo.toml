@@ -1,0 +1,14 @@
+[package]
+name = "bramble-core"
+version = "0.1.0"
+description = "Bramble core service implementations"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-api = { path = "../bramble-api" }
+bramble-bdf = { path = "../bramble-bdf" }
+bramble-crypto = { path = "../bramble-crypto" }
+bramble-sync = { path = "../bramble-sync" }
+bramble-transport = { path = "../bramble-transport" }
+getrandom = "0.2"

@@ -1,0 +1,10 @@
+[package]
+name = "briar-api"
+version = "0.1.0"
+description = "Platform-independent Briar application/UI contract"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-api = { path = "../bramble-api" }
+bramble-sync = { path = "../bramble-sync" }

@@ -1,0 +1,10 @@
+[package]
+name = "bramble-sync"
+version = "0.1.0"
+description = "Bramble sync records, messages, groups, and identifiers"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-crypto = { path = "../bramble-crypto" }
+bramble-transport = { path = "../bramble-transport" }

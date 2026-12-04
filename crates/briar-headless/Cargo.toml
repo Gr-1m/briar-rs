@@ -1,0 +1,12 @@
+[package]
+name = "briar-headless"
+version = "0.1.0"
+description = "Headless contract harness for the platform-independent Briar core"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-api = { path = "../bramble-api" }
+bramble-bdf = { path = "../bramble-bdf" }
+briar-api = { path = "../briar-api" }
+briar-core = { path = "../briar-core" }

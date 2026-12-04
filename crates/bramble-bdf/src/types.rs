@@ -1,0 +1,17 @@
+pub(crate) const NULL: u8 = 0x00;
+pub(crate) const FALSE: u8 = 0x10;
+pub(crate) const TRUE: u8 = 0x11;
+pub(crate) const INT_8: u8 = 0x21;
+pub(crate) const INT_16: u8 = 0x22;
+pub(crate) const INT_32: u8 = 0x24;
+pub(crate) const INT_64: u8 = 0x28;
+pub(crate) const FLOAT_64: u8 = 0x38;
+pub(crate) const STRING_8: u8 = 0x41;
+pub(crate) const STRING_16: u8 = 0x42;
+pub(crate) const STRING_32: u8 = 0x44;
+pub(crate) const RAW_8: u8 = 0x51;
+pub(crate) const RAW_16: u8 = 0x52;
+pub(crate) const RAW_32: u8 = 0x54;
+pub(crate) const LIST: u8 = 0x60;
+pub(crate) const DICTIONARY: u8 = 0x70;
+pub(crate) const END: u8 = 0x80;

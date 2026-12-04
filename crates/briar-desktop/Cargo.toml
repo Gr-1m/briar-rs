@@ -1,0 +1,12 @@
+[package]
+name = "briar-desktop"
+version = "0.1.0"
+description = "Desktop adapter over the platform-independent briar-api contract"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+briar-api = { path = "../briar-api" }
+
+[dev-dependencies]
+briar-core = { path = "../briar-core" }

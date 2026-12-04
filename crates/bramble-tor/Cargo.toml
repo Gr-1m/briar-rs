@@ -1,0 +1,8 @@
+[package]
+name = "bramble-tor"
+version = "0.1.0"
+description = "Tor control-port and SOCKS5 transport building blocks"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

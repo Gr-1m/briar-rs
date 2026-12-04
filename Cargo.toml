@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/bramble-bdf",
+    "crates/bramble-crypto",
+    "crates/bramble-transport",
+    "crates/bramble-sync",
+    "crates/bramble-api",
+    "crates/bramble-core",
+    "crates/bramble-tor",
+    "crates/briar-api",
+    "crates/briar-core",
+    "crates/briar-ffi",
+ "crates/briar-headless",
+ "crates/briar-desktop",
+]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

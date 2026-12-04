@@ -1,0 +1,8 @@
+[package]
+name = "bramble-bdf"
+version = "0.1.0"
+description = "Bramble Data Format (BDF) reader and writer"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]

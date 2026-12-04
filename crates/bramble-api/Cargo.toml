@@ -1,0 +1,11 @@
+[package]
+name = "bramble-api"
+version = "0.1.0"
+description = "Bramble core service contracts and shared identity/event types"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-bdf = { path = "../bramble-bdf" }
+bramble-crypto = { path = "../bramble-crypto" }
+bramble-sync = { path = "../bramble-sync" }

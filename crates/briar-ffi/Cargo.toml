@@ -1,0 +1,21 @@
+[package]
+name = "briar-ffi"
+version = "0.1.0"
+description = "UniFFI bindings for the platform-independent Briar contract"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+uniffi = { version = "0.33", features = ["cli"] }
+bramble-api = { path = "../bramble-api" }
+bramble-crypto = { path = "../bramble-crypto" }
+bramble-sync = { path = "../bramble-sync" }
+briar-api = { path = "../briar-api" }
+briar-core = { path = "../briar-core" }
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"

@@ -1,0 +1,9 @@
+[package]
+name = "bramble-transport"
+version = "0.1.0"
+description = "Bramble record framing, transport streams, and transport key derivation"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-crypto = { path = "../bramble-crypto" }

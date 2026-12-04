@@ -1,0 +1,18 @@
+[package]
+name = "briar-core"
+version = "0.1.0"
+description = "Briar application core implementing the UI contract"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bramble-api = { path = "../bramble-api" }
+bramble-bdf = { path = "../bramble-bdf" }
+bramble-core = { path = "../bramble-core" }
+bramble-crypto = { path = "../bramble-crypto" }
+bramble-sync = { path = "../bramble-sync" }
+bramble-tor = { path = "../bramble-tor" }
+bramble-transport = { path = "../bramble-transport" }
+briar-api = { path = "../briar-api" }
+quick-xml = "0.38"
+rusqlite = { version = "0.37", features = ["bundled-sqlcipher-vendored-openssl"] }
